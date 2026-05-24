@@ -151,7 +151,11 @@
       "instructorId": 102,
       "capacity": 30,
       "schedule": {
-        "days": ["Monday", "Wednesday", "Friday"],
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
         "time": "09:00-09:50",
         "room": "Tech 101"
       },
@@ -166,11 +170,16 @@
       "instructorId": 101,
       "capacity": 25,
       "schedule": {
-        "days": ["Tuesday", "Thursday"],
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
         "time": "10:00-11:50",
         "room": "Tech 205"
       },
-      "prerequisites": ["CS101"]
+      "prerequisites": [
+        "CS101"
+      ]
     },
     {
       "id": 203,
@@ -181,11 +190,16 @@
       "instructorId": 101,
       "capacity": 25,
       "schedule": {
-        "days": ["Monday", "Wednesday"],
+        "days": [
+          "Monday",
+          "Wednesday"
+        ],
         "time": "14:00-15:50",
         "room": "Tech 308"
       },
-      "prerequisites": ["CS201"]
+      "prerequisites": [
+        "CS201"
+      ]
     },
     {
       "id": 204,
@@ -196,11 +210,16 @@
       "instructorId": 102,
       "capacity": 28,
       "schedule": {
-        "days": ["Tuesday", "Thursday"],
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
         "time": "13:00-14:20",
         "room": "Tech 115"
       },
-      "prerequisites": ["CS101"]
+      "prerequisites": [
+        "CS101"
+      ]
     },
     {
       "id": 205,
@@ -211,11 +230,17 @@
       "instructorId": 104,
       "capacity": 30,
       "schedule": {
-        "days": ["Monday", "Wednesday", "Friday"],
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
         "time": "11:00-11:50",
         "room": "Tech 220"
       },
-      "prerequisites": ["CS201"]
+      "prerequisites": [
+        "CS201"
+      ]
     },
     {
       "id": 206,
@@ -226,7 +251,10 @@
       "instructorId": 103,
       "capacity": 35,
       "schedule": {
-        "days": ["Tuesday", "Thursday"],
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
         "time": "09:00-10:20",
         "room": "Math 150"
       },
@@ -241,11 +269,17 @@
       "instructorId": 105,
       "capacity": 20,
       "schedule": {
-        "days": ["Monday", "Wednesday"],
+        "days": [
+          "Monday",
+          "Wednesday"
+        ],
         "time": "15:00-16:50",
         "room": "Data 201"
       },
-      "prerequisites": ["CS201", "MATH210"]
+      "prerequisites": [
+        "CS201",
+        "MATH210"
+      ]
     }
   ],
   "enrollments": [
